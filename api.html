@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>API reference — open-sar-triad</title>
-  <meta name="description" content="Static JSON and STAC API for 14,000+ open SAR scenes from ICEYE, Umbra and Capella. No key, no account, no rate limit. Python client, STAC endpoints and download URLs." />
+  <meta name="description" content="Static JSON and STAC API for 15,000+ open SAR scenes from ICEYE, Umbra and Capella. No key, no account, no rate limit. Python client, STAC endpoints and download URLs." />
   <link rel="canonical" href="https://www.pmuguda.com/open-sar-triad/api.html" />
   <meta name="author" content="Pavan Muguda Sanjeevamurthy" />
   <meta name="theme-color" content="#0d1117" />
@@ -102,7 +102,7 @@
         <div class="ep">
           <code>GET /index.json</code>
           <span class="d">Compact search index over every scene.
-            <em>~2.5 MB. One array per scene rather than one object, to keep it small.</em></span>
+            <em>~2.8 MB. One array per scene rather than one object, to keep it small.</em></span>
         </div>
         <div class="ep">
           <code>GET /catalog.json</code>
@@ -116,7 +116,7 @@
         <div class="ep">
           <code>GET /items/{provider}.json</code>
           <span class="d">STAC ItemCollection with every scene for that provider.
-            <em>One file rather than 14,000 Items, which would churn the repository every week.</em></span>
+            <em>One file rather than 15,000 Items, which would churn the repository every week.</em></span>
         </div>
         <div class="ep">
           <code>GET /scenes/{provider}.geojson</code>
@@ -141,8 +141,8 @@
         <button class="copy" type="button">Copy</button>
 <pre>{
   "api_version": "1",
-  "generated": "2026-10-04T09:01:12+00:00",
-  "count": 14889,
+  "generated": "2026-12-11T20:18:21+00:00",
+  "count": 15184,
   "fields": ["id", "provider", "date", "mode", "orbit", "look", "pol", "landuse", "formats", "bbox"],
   "scenes": [
     ["ICEYE_4EKGVZ_20251110T124428Z_7004635_X42_SLEDF", "iceye", "2025-11-10",

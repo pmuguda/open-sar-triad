@@ -383,18 +383,19 @@ Clicking **Copy Share Link** in the Export panel copies the current URL to the c
 ## Product families
 
 Each provider has its own name for the same product, so asking for `SLC` by name returns
-**nothing** from Umbra — even though all 11,892 of its scenes carry complex data, labelled
+**nothing** from Umbra — even though 11,856 of its 12,001 scenes carry complex data, labelled
 `SICD`. The download control therefore groups by what the product *is* and resolves to each
 provider's equivalent, preferred product first.
 
 | Family | ICEYE | Umbra | Capella | Resolution order |
 |--------|-------|-------|---------|------------------|
-| Detected imagery | 373 | 11,892 | 2,364 | `GEO` → `GRD` → `GEC` → `SIDD` |
-| Complex (SLC-type) | 364 | 11,892 | 2,283 | `SLC` → `SICD` |
-| Phase history | 6 | 11,892 | 1,174 | `CPHD` |
-| Visual extras | 264 | 11,892 | 12 | `CSI` → `VID` |
+| Detected imagery | 728 | 12,001 | 2,358 | `GEO` → `GRD` → `GEC` → `SIDD` |
+| Complex (SLC-type) | 687 | 11,856 | 2,290 | `SLC` → `SICD` |
+| Phase history | 6 | 9,655 | 1,176 | `CPHD` |
+| Visual extras | 431 | 6,731 | 12 | `CSI` → `VID` |
 
-*(Scene counts from the current catalog; every family covers every provider.)*
+*(Scene counts from the catalog of 2026-12-11, 15,184 scenes; the live figures are in
+[`api/v1/stats.json`](https://www.pmuguda.com/open-sar-triad/api/v1/stats.json). Every family covers every provider.)*
 
 A scene contributes **one file per family** — the order picks the preferred product and falls
 back rather than downloading near-duplicates. Detected prefers `GEO` (terrain corrected via

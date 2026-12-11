@@ -69,9 +69,9 @@ cat = Catalog()
 
 # What is in the catalog?
 stats = cat.stats()
-print(stats["total"])            # 14798
-print(stats["by_provider"])      # {'umbra': 11892, 'capella': 2469, 'iceye': 437}
-print(stats["temporal_extent"])  # ['2020-12-31', '2026-08-19']
+print(stats["total"])            # 15184 (2026-12-11)
+print(stats["by_provider"])      # {'umbra': 12001, 'capella': 2455, 'iceye': 728}
+print(stats["temporal_extent"])  # ['2021-03-10', '2026-12-06']
 
 # Find scenes over an area, in a date window
 scenes = cat.search(
