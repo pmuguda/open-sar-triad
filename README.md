@@ -15,6 +15,12 @@ An interactive, browser-based map explorer for discovering and filtering open Sy
 
 **Live application:** https://pmuguda.github.io/open-sar-triad
 
+**Video walkthrough:** https://www.youtube.com/watch?v=hwu16PKBLAk
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=hwu16PKBLAk"><img src="https://i.ytimg.com/vi/hwu16PKBLAk/maxresdefault.jpg" alt="Watch the open-sar-triad video walkthrough on YouTube" width="720"></a>
+</p>
+
 **Author:** [Pavan Muguda Sanjeevamurthy](https://pmuguda.github.io/)
 
 **Support this project:** https://ko-fi.com/pavan_muguda
